@@ -27,11 +27,32 @@ Thumbs.db
 # Fly.io
 .fly/
 
-# Data (large files — regenerate via KNIME)
-# data/knime_anomaly_results.csv  ← keep this (dashboard needs it)
-# data/anomaly_results.csv        ← keep this (fallback)
+# Raw source data (large — regenerate via KNIME if needed)
+data/ai4i2020.csv
 
 # IDE
 .vscode/
 .idea/
 *.swp
+
+# Interview prep — local only, not for GitHub
+CLAUDE.md
+ACTION_PLAN.md
+BUILD_PLAN.md
+project.md
+power_platform.md
+build_pptx.py
+send_alert.py
+skills-lock.json
+docs/
+research/
+tests/
+presentation/
+test-results/
+.agents/
+
+# Node / Playwright
+node_modules/
+package.json
+package-lock.json
+playwright.config.ts
